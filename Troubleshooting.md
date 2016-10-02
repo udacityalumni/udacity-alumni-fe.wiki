@@ -13,7 +13,7 @@ I've had myself a few troubles setting up `node` and its associates for the udac
 
 But no(de) worries! :stuck_out_tongue_winking_eye:
 
-Here are some steps that helped me get out of that ditch. I can't guarantee success. But maybe that ton of luck comes jetting up when properly drilling down on the issue :hole:.
+Here are some steps that helped me get out of that ditch. I can't guarantee success. But maybe that ton of luck comes jetting up when properly drilling down on the issue.
 
 I wrote this as a step-by-step guide. It's meant for people who (like me) don't really completely know what's going on. I hope that reading through this will help to get the issues sorted out. And maybe (like me) you'll even learn a bit on the way.
 
