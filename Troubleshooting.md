@@ -38,7 +38,7 @@ In case of a white screen... oh well! Let's continue and try to get this working
 
 ### Where am I?
 
-Make sure that you are inside of the `alumni-client` folder. If you're now wondering where this folder should have come frome, [take a sidestep to here](https://github.com/udacityalumni/alumni-client/blob/master/how_to_get_started.md) (you'll need to do that first in order to run the app!)
+Make sure that you are inside of the `alumni-client` folder. If you're now wondering where this folder should have come from, [take a sidestep to here](https://github.com/udacityalumni/alumni-client/blob/master/how_to_get_started.md) (you'll need to do that first in order to run the app!)
 
 Okay. The folder is here and you've got a shell window open, where entering `pwd` (=print working directory) returns the correct path ending with `/alumni-client`.
 
