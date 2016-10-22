@@ -40,14 +40,14 @@ Yep, those colored thingies that are stuck on the Issues. They mean things. Usua
 - `duplicate`: This issue/question already came up and is discussed elsewhere (include a link to find that "elsewhere")
 
 #### level of expertise
-- `Easy for Newcomers`: That's probably where you'll want to chime in! Those are tasks that are easier to do for someone new to this - but equally important as other aspects! : )
+- `Easy for Newcomers`: That's probably where you'll want to chime in! Those are tasks that are easier to do for someone new to this - but equally important as other aspects!
 - `Medium`: Difficulty raised one bar. Get your feet wet first, then hop onto these tasks
 - `Challenging`: Those ones are, well, challenging. We all know that's a good thing, so don't be afraid. 🙂 But no need to rush to red.
 
 #### just fooling around
 - `April Fools`: I guess the name says it all. Nicely descriptive! Haha 😜 
 
-**One more thing:* Labels can be generated in the `Labels` tab. And [here is](https://github.com/FakeItEasy/FakeItEasy/wiki/Issue-labels) how someone else is using them.
+**One more thing:** Labels can be generated in the `Labels` tab. And [here is](https://github.com/FakeItEasy/FakeItEasy/wiki/Issue-labels) how someone else is using them.
 
 # Waffleboard
 For getting a hang on what is currently being worked on and what is waiting for helping hands, **waffle** is a useful app that integrates with the Issues in github.
